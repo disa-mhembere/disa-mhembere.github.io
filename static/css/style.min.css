@@ -212,7 +212,7 @@ a.forum-item-title:hover{color:inherit}.forum-icon .fa{font-size:30px;margin-top
 .center-orientation .vertical-timeline-icon i{margin-left:-12px;margin-top:-10px}.center-orientation .cssanimations .vertical-timeline-icon.is-hidden{visibility:hidden}
 }.vertical-timeline-content{position:relative;margin-left:60px;background:white;border-radius:.25em;padding:1em}.vertical-timeline-content:after{content:"";display:table;clear:both}
 .vertical-timeline-content h2{font-weight:400;margin-top:4px}.vertical-timeline-content p{margin:1em 0;line-height:1.6}.vertical-timeline-content .vertical-date{float:left;font-weight:500}
-.vertical-date small{color:#3385ff;font-weight:400}.vertical-timeline-content::before{content:'';position:absolute;top:16px;right:100%;height:0;width:0;border:7px solid transparent;border-right:7px solid white}
+.vertical-date small{color:#676a6c;font-weight:400}.vertical-timeline-content::before{content:'';position:absolute;top:16px;right:100%;height:0;width:0;border:7px solid transparent;border-right:7px solid white}
 @media only screen and (min-width:768px){.vertical-timeline-content h2{font-size:18px}.vertical-timeline-content p{font-size:13px}}@media only screen and (min-width:1170px){.center-orientation .vertical-timeline-content{margin-left:0;padding:1.6em;width:45%}
 .center-orientation .vertical-timeline-content::before{top:24px;left:100%;border-color:transparent;border-left-color:white}.center-orientation .vertical-timeline-content .btn{float:left}
 .center-orientation .vertical-timeline-content .vertical-date{position:absolute;width:100%;left:122%;top:2px;font-size:14px}.center-orientation .vertical-timeline-block:nth-child(even) .vertical-timeline-content{float:right}
@@ -520,7 +520,7 @@ table.shoping-cart-table tr td:last-child{width:80px}.product-name{font-size:16p
 .landing-page .carousel-image{position:absolute;right:10px;top:150px}.landing-page .carousel-indicators{padding-right:60px}.landing-page .carousel-caption h1{font-weight:700;font-size:38px;text-transform:uppercase;text-shadow:none;letter-spacing:-1.5px}
 .landing-page .carousel-caption p{font-weight:700;text-transform:uppercase;text-shadow:none}.landing-page .caption-link{color:#fff;margin-left:10px;text-transform:capitalize;font-weight:400}
 .landing-page .caption-link:hover{text-decoration:none;color:inherit}.landing-page .services{padding-top:60px}.landing-page .services h2{font-size:20px;letter-spacing:-1px;font-weight:600;text-transform:uppercase}
-.landing-page .features-block{margin-top:40px}.landing-page .features-text{margin-top:40px}.landing-page .features small{color:#3385ff}.landing-page .features h2{font-size:18px;margin-top:5px}
+.landing-page .features-block{margin-top:40px}.landing-page .features-text{margin-top:40px}.landing-page .features small{color:#676a6c}.landing-page .features h2{font-size:18px;margin-top:5px}
 .landing-page .features-text-alone{margin:40px 0}.landing-page .features-text-alone h1{font-weight:200}.landing-page .features-icon{color:#3385ff;font-size:40px}
 .landing-page .navy-section{margin-top:60px;background:#3385ff;color:#fff;padding:20px 0}.landing-page .gray-section{background:#f4f4f4;margin-top:60px}
 .landing-page .team-member{text-align:center}.landing-page .team-member img{margin:auto}.landing-page .social-icon a{background:#3385ff;color:#fff;padding:4px 8px;height:28px;width:28px;display:block;border-radius:50px}

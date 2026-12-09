@@ -1,0 +1,28 @@
+/* Dark theme: active when <html data-theme="dark"> (set in _includes/index_head.html). */
+html[data-theme="dark"] { color-scheme: dark; }
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] .landing-page .navbar-wrapper .navbar.navbar-scroll,
+html[data-theme="dark"] .navbar-collapse { background-color: #16181d; }
+html[data-theme="dark"] .landing-page .navbar-fixed-top.navbar-scroll { border-bottom-color: #2c313a !important; }
+html[data-theme="dark"] .landing-page .gray-section { background: #1e2128; }
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] h1, html[data-theme="dark"] h2, html[data-theme="dark"] h3, html[data-theme="dark"] h4,
+html[data-theme="dark"] li, html[data-theme="dark"] .landing-page .navbar-scroll.navbar-default .nav li a { color: #d0d3d8; }
+html[data-theme="dark"] .landing-page section p { color: #9aa0a6; }
+html[data-theme="dark"] .vertical-date small { color: #b4b9c0; }
+html[data-theme="dark"] a { color: #6ea8fe; }
+
+html[data-theme="dark"] .vertical-timeline-content { background: #262a33; }
+html[data-theme="dark"] #vertical-timeline.light-timeline:before { background: #2c313a; }
+@media (max-width: 1169px) {
+  html[data-theme="dark"] .vertical-timeline-content::before { border-right-color: #262a33; }
+}
+html[data-theme="dark"] .center-orientation .vertical-timeline-content::before { border-left-color: #262a33; }
+html[data-theme="dark"] .center-orientation .vertical-timeline-block:nth-child(even) .vertical-timeline-content::before { border-right-color: #262a33; }
+html[data-theme="dark"] hr { border-top-color: #2c313a; }
+
+/* Nav toggle: show the moon in light mode, the sun in dark mode. */
+.theme-toggle .fa-sun-o, html[data-theme="dark"] .theme-toggle .fa-moon-o { display: none; }
+html[data-theme="dark"] .theme-toggle .fa-sun-o { display: inline-block; }

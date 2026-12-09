@@ -20,6 +20,24 @@
   <!-- Custom styles for this template -->
   <!-- <link href="{{"static/css/pygments.css"| prepend: site.baseurl }}" rel="stylesheet"> -->
   <link href="{{"static/css/style.min.css"| prepend: site.baseurl }}" rel="stylesheet">
+  <link href="{{"static/css/dark.css"| prepend: site.baseurl }}" rel="stylesheet">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    // Theme follows the OS setting unless the visitor picked one with the nav toggle.
+    (function () {
+      var sys = matchMedia('(prefers-color-scheme: dark)');
+      function apply(t) { document.documentElement.setAttribute('data-theme', t); }
+      function system() { return sys.matches ? 'dark' : 'light'; }
+      apply(localStorage.getItem('theme') || system());
+      sys.addEventListener('change', function () { if (!localStorage.getItem('theme')) apply(system()); });
+      window.toggleTheme = function () {
+        var t = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        // Toggling back to match the OS clears the override, so the site follows the OS again.
+        if (t === system()) localStorage.removeItem('theme'); else localStorage.setItem('theme', t);
+        apply(t);
+      };
+    })();
+  </script>
 
   <!-- Third-party scripts -->
   <script async defer id="github-bjs" src="https://buttons.github.io/buttons.js"></script>

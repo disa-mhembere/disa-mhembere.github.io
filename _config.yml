@@ -11,7 +11,7 @@ author:
     name: Disa
     first_name: Disa
     last_name: Mhembere, PhD
-    email: disa@cs.jhu.edu
+    email: disa@jhu.edu
     #facebook_username: facebook_example
     github_username: disa-mhembere
     head_img: 'static/img/landing/disa.jpg'
@@ -19,7 +19,7 @@ author:
 # Website settings
 title: "Disa Mhembere"
 description: "Disa Mhembere Personal Website"
-keywords: "Disa Mhembere,Johns Hopkins University,JHU,computer science,MIT,IBM,Kyndi,Microsoft"
+keywords: "Disa Mhembere,Johns Hopkins University,JHU,computer science,MIT,IBM,Kyndi,Microsoft,AI infrastructure,distributed systems,LLM"
 
 # blog img path
 #img_path: '/' # TODO
@@ -30,7 +30,7 @@ linkedin:
     last_name: 'Mhembere'
     description: 'Husband, Technologist and Scholar'
     link: 'https://www.linkedin.com/in/disa-mhembere-0446a87'
-    email: 'disa@cs.jhu.edu'
+    email: 'disa@jhu.edu'
 
 # landing page
 landing:
@@ -39,12 +39,12 @@ landing:
     interests: 'Interests'
     experience: 'Selected Experience'
     skills: 'Skills'
-    projects: 'Project'
+    projects: 'Projects'
     pubs: 'Publications'
     teaching: 'Teaching'
     tennis: 'Tennis'
     #blog: 'Blog'
-    link: 'Link'
+    link: 'Contact'
 
 # my projects
 project:
@@ -55,19 +55,14 @@ project:
         git: 'https://github.com/neurodata/ndgrutedb'
     flashgraph:
         name: 'Graphyti: Semi-external memory graph applications on FlashGraph'
-        url: 'http://flashx.io/'
+        url: 'https://github.com/flashxio/FlashX'
         img: 'static/img/landing/graph.png'
         git: 'https://github.com/flashxio/FlashX'
     kmeans:
         name: 'clusterNOR: Parallel, Semi-external and Distributed Memory clustering framework'
-        url: 'https://github.com/disa-mhembere/knor'
+        url: 'https://github.com/flashxio/knor'
         img: 'static/img/landing/knor.png'
-        git: 'https://github.com/disa-mhembere/knor'
-    blci:
-        name: 'Brain-Lab CI'
-        url: 'https://neurodata-arxiv.github.io/blci'
-        img: 'static/img/landing/blci.png'
-        git: 'https://github.com/neurodata-arxiv/blci'
+        git: 'https://github.com/flashxio/knor'
     monya:
         name: 'monya: A fast, scalable decision forests building and querying framework'
         url: 'https://github.com/disa-mhembere/monya'
@@ -84,14 +79,7 @@ project:
 #  mac: 'Mac'
 #  life: 'Life'
 
-# donate
-#donate:
-#  wechat: 'static/img/pay/wechat.png'
-#  alipay: 'static/img/pay/alipay.png'
 
-# google analytics
-#ga:
-#  id: UA-73784599-1
 
 # Build settings
 encoding: "utf-8"

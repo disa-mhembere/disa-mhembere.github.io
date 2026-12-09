@@ -2767,7 +2767,7 @@ a.forum-item-title:hover {
   font-weight: 500;
 }
 .vertical-date small {
-  color: #3385FF;
+  color: #676a6c;
   font-weight: 400;
 }
 .vertical-timeline-content::before {
@@ -6835,7 +6835,7 @@ body.landing-page {
   margin-top: 40px;
 }
 .landing-page .features small {
-  color: #3385FF;
+  color: #676a6c;
 }
 .landing-page .features h2 {
   font-size: 18px;
